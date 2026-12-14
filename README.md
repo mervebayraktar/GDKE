@@ -27,6 +27,9 @@ Full dataset available on Zenodo: [https://doi.org/10.5281/zenodo.20525474](http
 This dataset is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
 ## Citation
-If you use this dataset, please cite:
 
-Bayraktar, M., Zalluhoğlu, C., Aldemir, A., Unutmaz, B., & Güldür Erkal, B. (2026). Geospatial Analysis for Identifying Blocked Roads after Earthquakes: A Case Study from the Kahramanmaras Earthquake. Journal of Performance of Constructed Facilities, 40(3), 04026016. https://doi.org/10.1061/JPCFEV.CFENG-5371
+This dataset is licensed under CC BY 4.0, which requires appropriate attribution. Any use of this dataset must cite the following publications:
+
+Bayraktar, M., Zalluhoğlu, C., Aldemir, A., Unutmaz, B., & Güldür Erkal, B. (2026). Geospatial Analysis for Identifying Blocked Roads after Earthquakes: A Case Study from the Kahramanmaras Earthquake. *Journal of Performance of Constructed Facilities*, 40(3), 04026016. https://doi.org/10.1061/JPCFEV.CFENG-5371
+
+Bayraktar, M., Zalluhoğlu, C., & Güldür Erkal, B. (2026). Intelligent Pathfinding Through Collapsed Structures Using Deep Learning for Post-Disaster Operations. *Journal of Earthquake Engineering*, 1–26. https://doi.org/10.1080/13632469.2026.2758127
