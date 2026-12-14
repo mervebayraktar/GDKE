@@ -28,7 +28,7 @@ This dataset is licensed under [Creative Commons Attribution 4.0 International (
 
 ## Citation
 
-This dataset is licensed under CC BY 4.0, which requires appropriate attribution. Any use of this dataset must cite the following publications:
+Any use of this dataset must cite the following publications:
 
 Bayraktar, M., Zalluhoğlu, C., Aldemir, A., Unutmaz, B., & Güldür Erkal, B. (2026). Geospatial Analysis for Identifying Blocked Roads after Earthquakes: A Case Study from the Kahramanmaras Earthquake. *Journal of Performance of Constructed Facilities*, 40(3), 04026016. https://doi.org/10.1061/JPCFEV.CFENG-5371
 
